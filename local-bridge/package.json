@@ -1,0 +1,13 @@
+{
+  "name": "ic-guide-local-modbus-bridge",
+  "version": "1.0.0",
+  "description": "I&C Guide Local Modbus Bridge Agent",
+  "main": "bridge.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}

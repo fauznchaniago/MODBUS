@@ -1,0 +1,8 @@
+{
+  "name": "Industrial VSD & Transmitter Trainer",
+  "description": "An interactive workbook detailing 2, 3, 4-wire systems alongside a high-fidelity VSD BOP simulator offering real manual/datasheet parameters for Siemens, ABB, Danfoss, Schneider, and Yaskawa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
